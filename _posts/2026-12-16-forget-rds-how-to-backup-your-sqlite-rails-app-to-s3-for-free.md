@@ -6,8 +6,6 @@ image:
  path: /assets/images/2026-12-16-Forget-Rds-How-To-Backup-Your-Sqlite-Rails-App-To-S3-For-Free/feature.webp
 ---
 
-# SQLite for Production: How to use Litestream for S3 disaster recovery
-
 For a long time, the "industry standard" for production was Postgres. People would tell you, *"You can't use SQLite in production, it's not a real database!"* 
 
 But in 2026, Rails 8 has proven that this is simply not true. SQLite is incredibly fast, easy to manage, and it eliminates the complexity of running a database server. 
