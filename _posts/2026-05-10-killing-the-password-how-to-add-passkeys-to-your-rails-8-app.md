@@ -16,6 +16,8 @@ This means your users can log into your Rails app using their laptop's TouchID, 
 
 Adding this to a Rails app sounds terrifying because cryptography is hard. But thanks to the `webauthn` gem, we can implement it without needing a PhD in math. Here is the step-by-step guide to adding Passkeys to your Rails app.
 
+If your app already runs Devise or the Rails 8 authentication generator, the table in  [this Rails 7 passkey guide](https://www.thegnar.com/blog/creating-passkey-authentication-in-a-rails-7-application) shows which gem fits.
+
 ## The Mental Model: How Passkeys Work
 
 Before we write code, you must understand the flow. It is a simple two-step dance:
